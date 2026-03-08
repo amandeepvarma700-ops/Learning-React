@@ -1,0 +1,47 @@
+React
+Know about all this bullshit folders from -
+ https://courses.bigbinaryacademy.com/learn-react/setting-up-react/getting-acquainted-with-the-files/
+
+
+•	JSX is just like HTML but in js.
+•	Components are one of the core concepts of React. React components are reusable building blocks in a React application. A React component is essentially a JavaScript function that returns a React element.
+const HelloWorld = () => <h1 className="headerBlock">Hello World!</h1>;
+
+•	Then we can use it just like normal HTML element (but in js)
+
+•	JSX identifies the tag names starting with small letters as HTML tags and passes string argument to createElement function. Whereas tag names starting with capital letters are considered as React components and passes the function reference as type.
+So we need to PascalCase to name our react function tags.
+
+•	props = properties - They are used to send data from one component to another.
+
+•  Some good things - 
+<Settings /> // language is defaulted to "English"
+<Settings language={undefined} /> // language is defaulted to "English"
+<Settings language="Spanish" /> // language is Spanish
+<Settings language={null} /> // language is null
+<Settings language="" /> // language is empty string
+<Settings language /> // language is true
+
+
+
+
+about truthy and falsy using and operator
+null && "Hello World!"                 // evaluates to null
+
+0 && "Hello World!"                    // evaluates to 0
+
+false && "Hello World!"                // evaluates to false
+
+anyOtherFalsyValue && "Hello World!"   // evaluates to `anyOtherFalsyValue`
+
+true && "Hello"                        // evaluates to "Hello"
+
+[] && "Hello"                          // evaluates to "Hello", empty array is truthy
+
+anyOtherTruthyValue && "Hello"         // evaluates to "Hello"
+
+true && 1 === 1 && "Hello"             // evaluates to "Hello"
+
+
+
+
